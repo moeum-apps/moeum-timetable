@@ -48,14 +48,14 @@ npm test
 
 ## 배포 (Vercel)
 
-- 주소: https://moeum-timetable.vercel.app · GitHub: https://github.com/hongryu95-afk/moeum-timetable · Vercel 프로젝트 `moeum-timetable`
+- 주소: https://moeum-timetable.vercel.app · GitHub: https://github.com/moeum-apps/moeum-timetable · Vercel 프로젝트 `moeum-timetable`
 - 환경변수 `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`는 Vercel에 등록돼 있다.
 - Supabase Redirect URLs: `https://moeum-timetable.vercel.app`(+`/**`), `http://localhost:3017`(+`/**`).
 
 원본은 `D:\myClaude\timetable`(myClaude 저장소 안의 폴더). 고친 뒤 올리는 순서:
 
 ```bash
-cd D:/myClaude && git subtree push -P timetable https://github.com/hongryu95-afk/moeum-timetable.git main
+cd D:/myClaude && git subtree push -P timetable https://github.com/moeum-apps/moeum-timetable.git main
 cd D:/myClaude/timetable && vercel --prod
 ```
 
